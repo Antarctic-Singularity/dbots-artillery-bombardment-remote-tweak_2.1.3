@@ -1,6 +1,6 @@
-# Artillery Bombardment Remote (DBot's Fork)
+# Artillery Bombardment Remote AS Edit (DBot's Fork)
 
-A Factorio mod that directs your artillery to bombard a selected area without having to target individual shots.
+A Factorio mod that directs your artillery to bombard a selected area without having to target individual shots. **Edited to unlock at start**
 
 ## Features
 
@@ -26,6 +26,7 @@ All technologies are unlocked at game start:
 
 See `factorio-artillery-bombardment-remote/changelog.txt` for version history and updates.
 
+## Editor
+Antarctic_Singularity for the tweak
 ## Author
-
 DBotThePony & Shane Madden
