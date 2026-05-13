@@ -1,0 +1,13 @@
+{
+    "name": "dbots-artillery-bombardment-remote",
+    "version": "2.1.3",
+    "title": "Artillery Bombardment Remote (DBot's fork)",
+    "author": "DBotThePony & Shane Madden",
+    "homepage": "https://gitlab.com/DBotThePony/factorio-artillery-bombardment-remote",
+    "factorio_version": "2.0",
+    "dependencies": [
+        "base >= 2.0",
+        "! artillery-bombardment-remote"
+    ],
+    "description": "Directs your artillery to bombard a selected area without having to target individual shots"
+}
